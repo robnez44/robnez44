@@ -1,43 +1,24 @@
-<h2 align="center">
-Software Developer • CS Student • ICPC & Data Science Enthusiast
-</h2>
+<h3 align="center">Software Engineer • ICPC Competitive Programmer</h3>
 
 ---
 
-## 📚 About Me
+### Hi, I'm Roberto
 
-- 🎓 Computer Science student at **UCA El Salvador**
-- 💻 Passionate about **Software Development**, especially **Backend Engineering**
-- ⚙️ Enthusiastic about **Competitive Programming**, **Algorithms**, and **Data Structures**
-- 🏆 **ICPC Regional Participant** — actively training problem-solving skills
-- 📊 Interested in **Data Science** and applying data-driven approaches to real problems
-- 🤖 Experience working with data using tools like **Pandas**, **NumPy**, and **scikit-learn**
-- 📚 Constant learner who enjoys building projects and improving step by step
+Software engineer from El Salvador, with a Computer Science background from UCA. My foundation is in algorithms and data structures, built through ICPC, and I'm working toward data science and machine learning.
 
----
+**Selected projects**
 
-## 🛠️ Technologies & Tools
+- [parser-cfg-cpp-es](https://github.com/robnez44/parser-cfg-cpp-es): an LL(1) parser for Spanish compared with spaCy, BETO and an LLM on accuracy, cost and scalability. I owned the evaluation and the IEEE-format report.
+- [XSS-Playground](https://github.com/robnez44/XSS-Playground): a deliberately vulnerable web app to practice cross-site scripting, with isolated rooms, a Content Security Policy and a threat model. [Live demo](https://xss-playground.onrender.com)
+- [ICPC-Training](https://github.com/robnez44/ICPC-Training): my competitive programming practice.
 
-### **Programming Languages**
-C++ • Java • JavaScript • TypeScript • Kotlin • Python
+**Highlights:** ICPC regional finalist in 2024, 2025 and 2026 · 1st place at PyloCTF 2026
 
-### **Web Development**
-- **Frontend:** HTML5 • CSS3 • JavaScript • TypeScript • React • Vite  
-- **Backend:** Node.js • Express • Spring Boot  
-- **Mobile:** Kotlin (Android) • Jetpack Compose
+**Tools**
 
-### **Data Science (Learning & Practice)**
-- **Data Processing:** NumPy • Pandas • scikit-learn  
-- **Visualization & Analysis:** Power BI • Jupyter Notebooks
----
+- **Languages:** Python, C++, TypeScript, JavaScript, Java, Kotlin, SQL
+- **Data:** pandas, NumPy, Matplotlib, scikit-learn, Jupyter, Power BI
+- **Databases:** PostgreSQL, MySQL, SQL Server, MongoDB
+- **Web:** React, Vite, Node.js, Express, FastAPI, Spring Boot
 
-## 📫 Connect With Me
-
-- 🌐 Portfolio: *coming soon*
-- 📧 Email: **robertomartinezr23@gmail.com**
-- 💼 LinkedIn: **<a href="https://www.linkedin.com/in/roberto-martinezz/">Roberto Martínez</a>**
-
----
-
-If you're interested in my work, feel free to explore my repositories or connect with me.  
-🚀 Always striving to learn more and build better solutions.
+**Contact:** [LinkedIn](https://www.linkedin.com/in/roberto-martinezz/) · robertomartinezr23@gmail.com
